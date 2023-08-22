@@ -1,4 +1,4 @@
-# The CHERIoT-SAFE subsystem has the following features.
+The CHERIoT-SAFE subsystem has the following features.
 
 - CHERIoT Core
 - Timers (2)
