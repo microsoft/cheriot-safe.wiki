@@ -1,4 +1,4 @@
-#Welcome to the cheriot-safe wiki!
+# Welcome to the cheriot-safe wiki!
 
-#Help
+# Help
 ## One
