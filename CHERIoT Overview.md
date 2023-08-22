@@ -11,7 +11,7 @@ The CHERI Capability Hardware Enhanced RISC Instructions on a Chip (CHERIoT) CPU
 
 Also please view the video in the link below to get a overview of CHERIoT capabilities.
 
-[CHERIoT A New Hopw](https://www.youtube.com/watch?v=dH7QUdXeVrI)
+[CHERIoT A New Hope](https://www.youtube.com/watch?v=dH7QUdXeVrI)
 
 # Source Code
 The CHERI Capability Hardware Enhanced RISC Instructions on a Chip (CHERIoT) source directory on GitHub is a repository that contains the source code and documentation for the CHERIoT CPU project. The repository includes the CHERIoT processor design, the CHERI Clang compiler, and the CHERI runtime libraries. The source code is written in C++, C, and Assembly language, and is available under the BSD 2-Clause License. In addition to the source code, the repository contains detailed documentation and tutorials on how to build and use the CHERIoT CPU, as well as research papers and presentations related to the project. The CHERIoT source directory on GitHub is a valuable resource for researchers and developers who are interested in understanding and contributing to the development of the CHERIoT CPU and its associated software tools. The source for this core is located at the following link.
