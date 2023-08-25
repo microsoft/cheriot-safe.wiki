@@ -1,6 +1,6 @@
 The CHERIoT-SAFE subsystem has the following features.
 
-- CHERIoT Core
+- Chierot-ibex Core
 - IROM (32K Bytes)
 - IRAM (256K Bytes)
 - DRAM (32K Bytes)
