@@ -16,3 +16,6 @@ The CHERIoT-SAFE subsystem has the following features.
 - GPIO (64)
 - Interrupt Controller
 - 4 PMOD ports (multiplexed with the GPIO)
+
+![image](https://github.com/microsoft/cheriot-safe/assets/116126768/7c28a205-93f3-4716-9767-09e891ba6e4c)
+
