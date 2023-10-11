@@ -3,11 +3,15 @@
 Below is the map of the CPU Memories
 
 | Memory  | Address        |  Size |
-|------------|-------------|-------|  
-| IROM       | 0x20000000  | 32K   | 
-| IRAM       | 0x20040000  | 256K  |
-| DRAM       | 0x200F0000  | 32K   |
-| GP RAM     | 0x8f020000  |  8K   |
+|------------|-------------|-------|
+| DBGMEM     | 0x0000_0000  |       |
+| PLIC       | 0x1000_0000  |       |
+| TBRE       | 0x1400_0000  | 4kB    |
+| CLINT timer| 0x1400_1000  | 4kB    |
+| IROM       | 0x2000_0000  | 32kB   | 
+| IRAM       | 0x2004_0000  | 256kB  |
+| DRAM       | 0x200F_0000  | 32kB   |
+| GP RAM     | 0x8f02_0000  |  8kB   |
 
 
 # Peripheral Memory map
