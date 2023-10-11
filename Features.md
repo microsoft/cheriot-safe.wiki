@@ -6,6 +6,8 @@ The CHERIoT-SAFE subsystem has the following features.
 - DRAM (32K Bytes)
 - RAM 8K Bytes
 - JTAG Debugger
+- PLIC interrupt controller
+- CLINT timer 
 - Timers (2)
 - UART
 - I2C
